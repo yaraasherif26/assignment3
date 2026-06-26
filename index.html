@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>The Town</title>
+  <style>
+
+    * {
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Georgia, serif;
+      color: #333;
+    }
+
+    /* ══ NAVBAR ══ */
+    header {
+      background-color: #1a1a2e;
+      padding: 18px 60px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      color: #e2b04a;
+      font-size: 26px;
+      font-weight: bold;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+    }
+
+    nav {
+      display: flex;
+      gap: 30px;
+    }
+
+    nav a {
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 14px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    /* ══ HERO ══ */
+    #hero {
+      background-image: url('the-town-bg-01.jpg');
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      padding: 140px 60px;
+      text-align: center;
+    }
+
+    #hero h1 {
+      color: #ffffff;
+      font-size: 58px;
+      letter-spacing: 6px;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+      text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+    }
+
+    #hero h1 span {
+      color: #e2b04a;
+    }
+
+    #hero p {
+      color: #f0f0f0;
+      font-size: 17px;
+      line-height: 1.8;
+      margin-bottom: 35px;
+      text-shadow: 1px 1px 4px rgba(0,0,0,0.8);
+    }
+
+    .btn {
+      background-color: #e2b04a;
+      color: #1a1a2e;
+      padding: 14px 36px;
+      font-size: 14px;
+      font-weight: bold;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      text-decoration: none;
+    }
+
+    /* ══ ABOUT ══ */
+    #about {
+      display: flex;
+      align-items: center;
+      gap: 0;
+      background-color: #f9f9f9;
+    }
+
+    .about-text {
+      flex: 1;
+      padding: 80px 60px;
+    }
+
+    .about-text h2 {
+      font-size: 32px;
+      color: #1a1a2e;
+      margin-bottom: 16px;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+    }
+
+    .about-text p {
+      color: #666;
+      font-size: 15px;
+      line-height: 1.9;
+      margin-bottom: 12px;
+    }
+
+    .about-img {
+      flex: 1;
+      height: 380px;
+    }
+
+    .about-img img {
+      width: 100%;
+      height: 100%;
+    }
+
+    /* ══ SERVICES ══ */
+    #services {
+      padding: 80px 60px;
+      background-color: #ffffff;
+      text-align: center;
+    }
+
+    #services h2 {
+      font-size: 32px;
+      color: #1a1a2e;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      margin-bottom: 10px;
+    }
+
+    #services p.subtitle {
+      color: #888;
+      font-size: 15px;
+      margin-bottom: 50px;
+    }
+
+    .services-grid {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+    }
+
+    .service-card {
+      background-color: #f4f4f4;
+      padding: 36px 28px;
+      flex: 1;
+      border-top: 4px solid #e2b04a;
+      text-align: left;
+    }
+
+    .service-card h3 {
+      font-size: 18px;
+      color: #1a1a2e;
+      margin-bottom: 12px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .service-card p {
+      color: #666;
+      font-size: 14px;
+      line-height: 1.8;
+    }
+
+    /* ══ GALLERY ══ */
+    #gallery {
+      padding: 80px 60px;
+      background-color: #1a1a2e;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    #gallery h2 {
+      font-size: 32px;
+      color: #ffffff;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      margin-bottom: 10px;
+    }
+
+    #gallery p.subtitle {
+      color: #aaa;
+      font-size: 15px;
+      margin-bottom: 40px;
+    }
+
+    .gallery-wrapper {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    .gallery-slides {
+      display: flex;
+      gap: 16px;
+    }
+
+    .gallery-slides img {
+      width: 220px;
+      height: 160px;
+      border: 3px solid #e2b04a;
+    }
+
+    .gallery-btn {
+      background-color: #e2b04a;
+      color: #1a1a2e;
+      border: none;
+      font-size: 28px;
+      font-weight: bold;
+      padding: 12px 20px;
+      cursor: pointer;
+    }
+
+    /* ══ CONTACT ══ */
+    #contact {
+      background-image: url('the-town-bg-02.jpg');
+      background-size: cover;
+      background-position: center;
+      padding: 100px 60px;
+      text-align: center;
+    }
+
+    #contact h2 {
+      font-size: 32px;
+      color: #ffffff;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      margin-bottom: 10px;
+      text-shadow: 1px 1px 6px rgba(0,0,0,0.8);
+    }
+
+    #contact p.subtitle {
+      color: #f0f0f0;
+      font-size: 15px;
+      margin-bottom: 40px;
+      text-shadow: 1px 1px 4px rgba(0,0,0,0.8);
+    }
+
+    .contact-box {
+      display: flex;
+      justify-content: center;
+      gap: 60px;
+    }
+
+    .contact-item h4 {
+      color: #e2b04a;
+      font-size: 15px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 6px;
+    }
+
+    .contact-item p {
+      color: #ffffff;
+      font-size: 14px;
+      text-shadow: 1px 1px 4px rgba(0,0,0,0.8);
+    }
+
+    /* ══ FOOTER ══ */
+    footer {
+      background-color: #111122;
+      padding: 24px 60px;
+      text-align: center;
+    }
+
+    footer p {
+      color: #666;
+      font-size: 13px;
+      letter-spacing: 1px;
+    }
+
+    footer span {
+      color: #e2b04a;
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header>
+    <div class="logo">The Town</div>
+    <nav>
+      <a href="#hero">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section id="hero">
+    <h1>Welcome to <span>The Town</span></h1>
+    <p>A place where creativity meets purpose. <br> We build experiences that people remember.</p>
+    <a href="#about" class="btn">Discover More</a>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="about-text">
+      <h2>About Us</h2>
+      <p>We are a passionate team dedicated to building beautiful digital experiences. Our work combines clean design with smart technology to create products that truly stand out.</p>
+      <p>Founded in 2020, The Town has grown into a creative hub for designers, developers, and storytellers who care deeply about their craft.</p>
+      <br>
+      <a href="#services" class="btn">Our Services</a>
+    </div>
+    <div class="about-img">
+      <img src="the-town-01.jpg" alt="The Town Street">
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <h2>Our Services</h2>
+    <p class="subtitle">What we do best — for you</p>
+    <div class="services-grid">
+      <div class="service-card">
+        <h3>Web Design</h3>
+        <p>We craft visually stunning websites that reflect your brand and engage your audience from the first scroll.</p>
+      </div>
+      <div class="service-card">
+        <h3>Development</h3>
+        <p>Clean, efficient, and scalable code. We build fast and reliable websites that perform on every device.</p>
+      </div>
+      <div class="service-card">
+        <h3>Branding</h3>
+        <p>Your brand is your story. We help you tell it consistently and powerfully across every touchpoint.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery">
+    <h2>Gallery</h2>
+    <p class="subtitle">A glimpse of our world</p>
+    <div class="gallery-wrapper">
+      <button class="gallery-btn" onclick="changeGallery(-1)">&#8249;</button>
+      <div class="gallery-slides" id="gallery-slides">
+        <img src="gallery-tn-01.jpg" alt="Gallery 1">
+        <img src="gallery-tn-02.jpg" alt="Gallery 2">
+        <img src="gallery-tn-03.jpg" alt="Gallery 3">
+      </div>
+      <button class="gallery-btn" onclick="changeGallery(1)">&#8250;</button>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p class="subtitle">We'd love to hear from you</p>
+    <div class="contact-box">
+      <div class="contact-item">
+        <h4>Email</h4>
+        <p><a href="mailto:yaraasherif.gouda@gmail.com" style="color: white;">YaraSherif@gmail.com</a></p>
+      </div>
+      <div class="contact-item">
+        <h4>Phone</h4>
+        <p>+20 123 456 7890</p>
+      </div>
+      <div class="contact-item">
+        <h4>Location</h4>
+        <p>Cairo, Egypt</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2025 <span>Yara Sherif</span>. All rights reserved.</p>
+  </footer>
+
+  <!-- JAVASCRIPT -->
+  <script>
+    var allImages = [
+      'gallery-tn-01.jpg',
+      'gallery-tn-02.jpg',
+      'gallery-tn-03.jpg',
+      'gallery-tn-04.jpg',
+      'gallery-tn-05.jpg',
+      'gallery-tn-06.jpg'
+    ];
+
+    var startIndex = 0;
+
+    function changeGallery(direction) {
+      startIndex = startIndex + (direction * 3);
+      if (startIndex >= allImages.length) { startIndex = 0; }
+      if (startIndex < 0) { startIndex = 3; }
+      var slides = document.querySelectorAll('#gallery-slides img');
+      slides[0].src = allImages[startIndex];
+      slides[1].src = allImages[startIndex + 1];
+      slides[2].src = allImages[startIndex + 2];
+    }
+  </script>
+
+</body>
+</html>
